@@ -1,4 +1,7 @@
-# SMovie
+# Movie Info
+
+Expo and React Native movie browser using The Movie Database API.
+
 A movie app UI built using React native.Its fetching the Data from TheMovieDb API.
 
 <p align="center">
